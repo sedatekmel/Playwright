@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4224","@Web Screenshot & Visual Comparision","","2025-12-24","passed","2025-12-24","","MoreValidations.spec.js","",""
+"","3195","@Web Playwright GetBy Test","","2025-12-24","passed","2025-12-24","","GetByLocators.spec.js","",""
+"","2836","@Web Calendar validations","","2025-12-24","failed","2025-12-24","","Calendar.spec.js","",""
+"","10397","@Web E-commerce E2E Test","","2025-12-24","failed","2025-12-24","","E2ETest.spec.js","",""
+"","30260","@Web Popup validations","","2025-12-24","broken","2025-12-24","","MoreValidations.spec.js","",""
+"","7493","@Web E-commerce E2E Test","","2025-12-24","passed","2025-12-24","","E2ETestWithGetBy.spec.js","",""
